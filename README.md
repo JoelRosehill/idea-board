@@ -49,14 +49,16 @@ The server creates `data/tasks.json` and `data/users.json` on first run.
 
 ## Accounts
 
-Two default accounts exist so the board is usable immediately:
+On first start the server writes `data/users.json` with two default accounts:
 
 | User | Password |
 |---|---|
 | JK | `autoflow1` |
 | MV | `autoflow2` |
 
-Edit `data/users.json` after the first run to change names and passwords, then restart the server.
+`data/` is not tracked in git, so no real accounts are stored in the repository.
+Edit `data/users.json` after the first run to change names and passwords, then
+restart the server.
 
 ```json
 [

@@ -1,4 +1,7 @@
 node_modules/
+
+# Runtime data: created on first run, may contain accounts and task content
+data/
 # Environment files, keep secrets out of git
 .env
 .env.*
